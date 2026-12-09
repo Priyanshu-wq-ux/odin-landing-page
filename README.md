@@ -4,7 +4,7 @@ A responsive landing page built with semantic HTML5 and CSS3 Flexbox, following 
 
 ## Live Demo
 
-- **Live Site:** [https://<your-username>.github.io/landing-page/](https://<your-username>.github.io/landing-page/)
+- **Live Site:** [https://priyanshu-wq-ux.github.io/odin-landing-page/](https://priyanshu-wq-ux.github.io/odin-landing-page/)
 
 ## Features
 
